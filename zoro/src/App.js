@@ -5,7 +5,10 @@ import ConditionalRender from "./components/ConditionalRender";
 import StringLiteral from "./components/StringLiteral";
 import CounterUseState from "./components/CounterUseState";
 import FetchData from "./components/FetchData";
-
+import Parent from "./components/Parent";
+import Child from "./components/Child";
+import SimpleForm from "./components/SimpleForm";
+import ListRender from "./components/ListRender";
 // import logo from './logo.svg';
 // import './App.css';
 
@@ -44,6 +47,9 @@ function App() {
       <StringLiteral/>
       <CounterUseState/>
       <FetchData/>
+      <Parent/>
+      <SimpleForm/>
+      <ListRender/>
     </div>
   );
 }
